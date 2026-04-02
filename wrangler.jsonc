@@ -1,5 +1,5 @@
 {
-  "name": "msd-installation",
+  "name": "msd-visit",
   "main": ".open-next/worker.js",
   "assets": {
     "directory": ".open-next/assets"
@@ -13,7 +13,7 @@
     // Public vars (safe to commit)
     "NEXT_PUBLIC_SUPABASE_URL": "https://skprvyuhxnlwyhjhukpr.supabase.co",
     "NEXT_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InNrcHJ2eXVoeG5sd3loamh1a3ByIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjE0NzI2MTAsImV4cCI6MjA3NzA0ODYxMH0.A079VVlRfJDHhcxMlx5RXL_7jQ79dt9j3qHZ3k6A8PA",
-    "NEXT_PUBLIC_APP_URL": "https://installation.mudrabase.in",
+    "NEXT_PUBLIC_APP_URL": "https://visit.mudrabase.in",
     // R2 Storage (public config)
     "R2_BUCKET_NAME": "ghar-khojo",
     "R2_ENDPOINT": "https://100cd1b89d3b20902f6d8c56ad05e975.r2.cloudflarestorage.com",
